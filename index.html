@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appdod ── Portofolio</title>
+    <link rel="icon" type="image/png" href="profile 3.png">
+    <link rel="apple-touch-icon" href="profile 3.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Appdod</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Overlay -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+<button class="mobile-menu-close" id="mobileMenuClose">
+    ✕
+</button>
+    <ul>
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About Me</a></li>
+        <li><a href="#projects" onclick="closeMenu()">Project</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+
+</div>
+
+    <!-- Hero  -->
+    <section id="home" class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image">
+                    <img src="profile 3.png" alt="Profile">
+                </div>
+                <h1 class="fade-in">Halo, Saya Appdod Map Builder</h1>
+                <p class="fade-in-delay"><span id="typewriter"></span><span class="cursor">|</span></p>
+                <a href="#about" class="btn fade-in-delay-2">About Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About  -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    Perkenalkan, nama saya Reahan Aldi Pangestu Dhana Thani, meskipun banyak orang mengenal saya dengan nama Appdod. Saya lahir di Bekasi pada 25 Juni 2007 dan merupakan lulusan SMK jurusan Teknik Komputer dan Jaringan (TKJ).
+Saya mulai bermain Roblox sejak tahun 2015, dan ketertarikan saya terhadap dunia pengembangan game muncul ketika saya masih duduk di bangku kelas 1 SMP. Sejak tahun 2019, saya mulai mempelajari berbagai aspek pengembangan game secara mandiri. Setelah melalui proses belajar yang panjang dan konsisten, pada tahun 2025 saya mulai menekuni dunia pengembangan game Roblox secara lebih serius dan profesional.
+
+                </p>
+                <p>
+                    Dalam waktu sekitar satu tahun, saya berhasil memperoleh kepercayaan untuk bergabung dan berkontribusi dalam beberapa proyek, termasuk di Indo Hangout. Hingga saat ini, saya telah berpartisipasi dalam pembuatan lebih dari 10 permainan di Roblox, dengan fokus pada pengembangan sistem, gameplay, dan pengalaman pemain.
+
+Saya terus berupaya meningkatkan kemampuan saya dalam bidang pengembangan game, serta berkomitmen untuk menciptakan pengalaman bermain yang menarik, inovatif, dan berkualitas bagi para pemain.
+                </p>
+                <div class="skills">
+                    <div class="skill-item">
+                        <i class="fas fa-cube"></i>
+                        <h3>3D Modeling</h3>
+                        <p>Pembuatan model 3D yang detail dan optimized</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <h3>Lighting Design</h3>
+                        <p>Pencahayaan yang atmosferik dan dramatis</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>Game Design</h3>
+                        <p>Desain map yang fun dan engaging</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Project</h2>
+        </div>
+        <div class="project-scroll-outer">
+            <button class="project-nav-btn project-nav-prev" id="projPrev" aria-label="Previous">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <div class="project-slider-viewport" id="projectScroll">
+                    <!-- Slide 1 -->
+                    <div class="project-slide-group active">
+                        <div class="project-item">
+                            <img src="image1.png" alt="Loop Studio">
+                            <div class="project-item-title">Loop Studio</div>
+                        </div>
+                        <div class="project-item">
+                            <img src="image2.png" alt="The Cave">
+                            <div class="project-item-title">The Cave</div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="project-slide-group">
+                        <div class="project-item">
+                            <img src="image3.png" alt="Indo Hangout">
+                            <div class="project-item-title">Indo Hangout</div>
+                        </div>
+                        <div class="project-item">
+                            <img src="image4.png" alt="Indo Hangout x Glints TapLoker">
+                            <div class="project-item-title">Indo Hangout x Glints TapLoker</div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="project-slide-group">
+                        <div class="project-item">
+                            <img src="image5.png" alt="Loteng">
+                            <div class="project-item-title">Loteng</div>
+                        </div>
+                        <div class="project-item">
+                            <img src="image6.png" alt="Bisikan Makam">
+                            <div class="project-item-title">Bisikan Makam</div>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="project-slide-group">
+                        <div class="project-item">
+                            <img src="image7.png" alt="Warteg Anomalies">
+                            <div class="project-item-title">Warteg Anomalies</div>
+                        </div>
+                    </div>
+            </div>
+
+            <button class="project-nav-btn project-nav-next" id="projNext" aria-label="Next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Dots -->
+        <div class="project-dots">
+            <span class="project-dot active" data-slide="0"></span>
+            <span class="project-dot" data-slide="1"></span>
+            <span class="project-dot" data-slide="2"></span>
+            <span class="project-dot" data-slide="3"></span>
+        </div>
+    </section>
+    <!-- IMAGE MODAL -->
+<div class="image-modal" id="imageModal">
+
+    <button class="modal-close" id="modalClose">✕</button>
+
+    <button class="modal-prev" id="modalPrev">❮</button>
+
+    <img id="modalImage" src="" alt="Preview">
+
+    <button class="modal-next" id="modalNext">❯</button>
+
+</div>
+<section id="contact" class="contact">
+    <div class="container">
+
+        <h2 class="section-title">Order</h2>
+
+        <p class="contact-subtitle">
+            Ingin memiliki map Roblox yang unik, detail, dan sesuai dengan konsep Anda?
+            Mari berdiskusi dan wujudkan proyek impian Anda bersama saya.
+            Klik tombol di bawah untuk memulai.
+        </p>
+
+        <div class="contact-cards">
+
+            <div class="contact-card">
+
+                <div class="contact-card-icon discord-icon">
+                    <!-- SVG Discord -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                    </svg>
+                </div>
+
+                <h3>Order Now</h3>
+
+                <p>
+                    Diskusikan kebutuhan proyek Roblox Anda bersama saya melalui Discord.
+                    Saya siap membantu mewujudkan map sesuai konsep yang Anda inginkan.
+                </p>
+
+                <a href="https://discord.gg/AeqXtpbu98" target="_blank">
+                    Mulai Order
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <section id="contact" class="contact socmed-section">
+        <div class="container">
+            <h2 class="section-title">Sosial Media</h2>
+            <p class="contact-subtitle">Kamu bisa membuat map roblox seperti saya? dan ingin berkolaborasi dengan saya? Hubungi sosial media saya di bawah ini!</p>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-card-icon tiktok-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.67a8.17 8.17 0 004.78 1.53V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+                    </div>
+                    <h3>TikTok</h3>
+                    <p>@reahanaldii</p>
+                    <a href="https://www.tiktok.com/@reahanaldii" target="_blank">Kunjungi Profil</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-card-icon instagram-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>@reahanaldi</p>
+                    <a href="https://www.instagram.com/appdod" target="_blank">Kunjungi Profil</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>Appdod</h2>
+                    <p>Professional Roblox Map Builder yang berdedikasi menciptakan dunia virtual berkualitas tinggi untuk komunitas Roblox Indonesia.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigasi</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">Tentang Saya</a></li>
+                            <li><a href="#projects">Project</a></li>
+                            <li><a href="#contact">Kontak</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Layanan</h4>
+                        <ul>
+                            <li>Map Building</li>
+                            <li>Environment Design</li>
+                            <li>Lighting & FX</li>
+                            <li>Custom Commission</li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Sosial Media</h4>
+                        <ul class="footer-social-list">
+                            <li>
+                                <a href="https://www.tiktok.com/@reahanaldii" target="_blank" class="footer-social-link">
+                                    <span class="footer-social-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.67a8.17 8.17 0 004.78 1.53V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+                                    </span>
+                                    <span class="footer-social-text">@reahanaldii</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/reahanaldi" target="_blank" class="footer-social-link">
+                                    <span class="footer-social-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                                    </span>
+                                    <span class="footer-social-text">@reahanaldi</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://discord.gg/ck8M2GCW" target="_blank" class="footer-social-link">
+                                    <span class="footer-social-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                                    </span>
+                                    <span class="footer-social-text">Appdod</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Roblox Map Builder — Reahan Aldi Pangestu. All rights reserved.</p>
+                <p>Made with love for Roblox Community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Button + Popup -->
+    <div class="chat-widget" id="chatWidget">
+        <!-- Popup -->
+        <div class="chat-popup" id="chatPopup">
+            <div class="chat-popup-header">
+                <div class="chat-popup-avatar">
+                    <img src="profile 3.png" alt="Appdod">
+                </div>
+                <div>
+                    <div class="chat-popup-name">Appdod</div>
+                    <div class="chat-popup-status">Map Builder</div>
+                </div>
+                <button class="chat-popup-close" id="chatClose" aria-label="Close">✕</button>
+            </div>
+            <div class="chat-popup-body">
+                <p class="chat-popup-greeting">Halo! 👋</p>
+                <p class="chat-popup-sub">Mau order map Roblox? Saya siap bantu wujudkan konsep kamu.</p>
+                <div class="chat-popup-action">
+                    <p class="chat-popup-action-label">Mulai percakapan</p>
+                    <a href="https://discord.gg/AeqXtpbu98" target="_blank" class="chat-popup-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                        </svg>
+                        Order di Discord
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Toggle Button -->
+        <button class="chat-toggle" id="chatToggle" aria-label="Chat">
+            <!-- Icon chat (default) -->
+            <svg class="chat-icon-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/>
+            </svg>
+            <!-- Icon close (saat popup terbuka) -->
+            <svg class="chat-icon-close" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+            </svg>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
